@@ -33,6 +33,35 @@ document.querySelectorAll("#siteNav .nav-link, #siteNav [data-bs-toggle='modal']
 const copyEmailButton = document.querySelector("[data-copy-email]");
 const copyEmailStatus = document.querySelector(".copy-email-status");
 
+const privacyDialog = document.querySelector("dialog#privacy");
+const contactModal = document.getElementById("contactModal");
+let privacyOpener;
+
+document.querySelectorAll('a[href="#privacy"]').forEach(link => {
+  link.addEventListener("click", event => {
+    event.preventDefault();
+    privacyOpener = link;
+    privacyDialog.querySelector(".site-privacy-content").scrollTop = 0;
+    if (link.hasAttribute("data-open-privacy")) {
+      contactModal.addEventListener("hidden.bs.modal", () => privacyDialog.showModal(), {once: true});
+      bootstrap.Modal.getInstance(contactModal).hide();
+    } else {
+      privacyDialog.showModal();
+    }
+  });
+});
+
+privacyDialog.addEventListener("close", () => {
+  if (privacyOpener?.hasAttribute("data-open-privacy")) {
+    contactModal.addEventListener("shown.bs.modal", () => {
+      privacyOpener.focus({preventScroll: true});
+    }, {once: true});
+    bootstrap.Modal.getOrCreateInstance(contactModal).show();
+  } else {
+    privacyOpener?.focus({preventScroll: true});
+  }
+});
+
 const copyText = async text => {
   if (navigator.clipboard && window.isSecureContext) {
     await navigator.clipboard.writeText(text);

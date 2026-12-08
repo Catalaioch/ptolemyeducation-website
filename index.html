@@ -3,18 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ptolemy gives schools a new class of evidence: a clear view of the day-to-day work behind outcomes, progress and teaching quality.">
+  <meta name="description" content="Get more value from school leadership spending. Ptolemy brings evidence, reporting and follow-up together.">
   <title>Ptolemy — School Telemetry</title>
   <link rel="icon" type="image/png" href="assets/images/Ptolemy_Relational_Field_Favicon.png?v=1">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Libre+Caslon+Display&amp;display=swap" rel="stylesheet">
+  <link href="assets/bootstrap-preview/bootstrap.min.css" rel="stylesheet">
   <script>
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     if (!location.hash || location.hash === "#top") window.scrollTo(0, 0);
   </script>
   <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/leadership-preview.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -30,248 +28,160 @@
       <div class="collapse navbar-collapse" id="siteNav">
         <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
           <li class="nav-item"><a class="nav-link" href="#top">The overview</a></li>
-          <li class="nav-item"><a class="nav-link" href="#evidence">The evidence</a></li>
-          <li class="nav-item"><a class="nav-link" href="#evidence-conversation">The conversation</a></li>
-          <li class="nav-item"><a class="nav-link" href="#difference">The example</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how-and-why">How it works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#security">Security</a></li>
           <li class="nav-item ms-lg-2"><button class="btn btn-brand btn-sm px-4" type="button" data-bs-toggle="modal" data-bs-target="#contactModal">Talk to Us</button></li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <header class="hero" id="top">
+  <header class="hero leadership-hero" id="top">
     <div class="hero-watermark" aria-hidden="true"></div>
     <div class="container position-relative">
       <div class="row align-items-center min-vh-100 py-5 gy-5">
-        <div class="col-lg-6 pt-5 hero-copy-column">
-          <p class="eyebrow mb-4">School improvement, seen more clearly</p>
-          <h1 class="display-title mb-4">A new class<br>of <span>evidence.</span></h1>
-          <p class="hero-lead mb-4">Your school already analyses student outcomes, rates of progress and teaching quality. Ptolemy helps you go one level deeper.</p>
-          <p class="hero-copy mb-5">See the day-to-day work behind the measures—and understand what your next decision may set in motion.</p>
-          <button class="trial-banner trial-banner-v6 trial-banner-action" type="button" data-bs-toggle="modal" data-bs-target="#contactModal" aria-label="Open contact details for the April 2027 school trials">
-            <span class="trial-banner-label">April 2027 trials</span>
+        <div class="col-lg-6 hero-copy-column">
+          <div class="leadership-identity">
+            <p class="eyebrow">School improvement seen differently</p>
+          </div>
+          <h1 class="display-title mb-4">Get more value for every pound you spend on <span>leadership.</span></h1>
+          <div class="hero-copy">
+            <p>Ptolemy tells the story of your school, connecting what leaders do with what changes in classrooms and what changes for pupils. It’s the little things, seen together, that can show you where your opportunities lie.</p>
+          </div>
+          <button class="trial-banner trial-banner-v6 trial-banner-action school-pilot-banner" type="button" data-bs-toggle="modal" data-bs-target="#contactModal" aria-label="Register interest in the April 2027 school pilots">
+            <span class="trial-banner-label">April 2027</span>
             <span class="trial-banner-copy">
-              <strong>Two school trials planned.</strong>
-              <span>No fee, with training and direct help throughout. On Sale from Jan 2028</span>
-              <span class="trial-banner-cta">If you are interested, do get in touch <b aria-hidden="true">&rarr;</b></span>
+              <strong>Free school pilots planned</strong>
+              <span>Try Ptolemy with your leadership team and help shape how it works in schools. There’s no fee, and we’ll provide training and direct support throughout. On sale from January 2028.</span>
+              <span class="trial-banner-cta">Register your school’s interest <b aria-hidden="true">&rarr;</b></span>
             </span>
           </button>
           <div class="d-flex flex-wrap gap-3 hero-actions">
-            <button class="btn btn-brand btn-lg" type="button" data-bs-toggle="modal" data-bs-target="#contactModal">Enquire about the trials <span class="action-arrow" aria-hidden="true">&rarr;</span></button>
+            <button class="btn btn-brand btn-lg" type="button" data-bs-toggle="modal" data-bs-target="#contactModal">Enquire about the pilots <span class="action-arrow" aria-hidden="true">&rarr;</span></button>
             <button class="btn btn-outline-brand btn-lg" type="button" data-bs-toggle="modal" data-bs-target="#contactModal">Ask about Ptolemy <span class="action-arrow" aria-hidden="true">&rarr;</span></button>
           </div>
         </div>
         <div class="col-lg-6 hero-journey-column">
-          <div class="depth-card" aria-label="The self-evaluation journey from established evidence to the Ptolemy dataset">
-            <div class="journey-head">
-              <p class="depth-kicker">The self-evaluation journey</p>
-            </div>
-
-            <div class="journey-section established-section">
-              <div class="journey-stage stage-established">
-                <span>Stage 1</span>
-                <div><strong>Established evidence</strong><small>The picture your school already analyses</small></div>
-              </div>
-
-              <div class="familiar-flow">
-                <div class="evidence-layer">
-                  <span>01</span><strong>Student outcomes</strong><small>Where are we?</small>
-                </div>
-                <div class="journey-arrow" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" focusable="false">
-                    <path d="M12 3v15M6.5 12.5 12 18l5.5-5.5" />
-                  </svg>
-                </div>
-                <div class="evidence-layer layer-two">
-                  <span>02</span><strong>Student progress</strong><small>What value have we added?</small>
-                </div>
-                <div class="journey-arrow arrow-two" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" focusable="false">
-                    <path d="M12 3v15M6.5 12.5 12 18l5.5-5.5" />
-                  </svg>
-                </div>
-                <div class="evidence-layer layer-three">
-                  <span>03</span><strong>Teaching quality</strong><small>How well are we teaching?</small>
-                </div>
-              </div>
-            </div>
-
-            <div class="stage-connector" aria-label="Choose to go one level deeper">
-              <svg viewBox="0 0 32 48" aria-hidden="true" focusable="false">
-                <path d="M16 3v34M7 28l9 9 9-9" />
-              </svg>
-            </div>
-
-            <div class="journey-section deeper-section">
-              <div class="journey-stage stage-deeper">
-                <span>Stage 2</span>
-                <div><strong>Go one level deeper</strong><small>Evidence of the work itself</small></div>
-              </div>
-
-              <div class="ptolemy-dataset">
-                <div class="dataset-head">
-                  <span class="dataset-number">04</span>
-                  <span class="dataset-label"><b>✦</b> The Ptolemy dataset</span>
-                </div>
-                <div class="dataset-message dataset-message-v5">
-                  <h2>Ptolemy looks under the bonnet of your school.</h2>
-                  <blockquote>Not what was planned to happen, not what you thought might have happened, but <strong>what actually happened.</strong></blockquote>
-                  <p class="dataset-focus">The data helps you track how well your school is maintaining its focus on the things that actually matter.</p>
-                </div>
-              </div>
-            </div>
-          </div>
+          <section class="leadership-benefits" aria-labelledby="benefits-title">
+            <h2 id="benefits-title">Five gains for your school</h2>
+            <ul class="leadership-gains">
+              <li>
+                <div class="gain-illustration"><svg viewBox="0 0 50 21.5" aria-hidden="true" focusable="false"><path d="M14 10.75 L14.00 2.15 A8.6 8.6 0 0 1 21.45 15.05 Z" fill="#cfe7ee"/><circle cx="14" cy="10.75" r="8.6" fill="none" stroke="#17384a" stroke-width="0.8"/><line x1="14.00" y1="3.55" x2="14.00" y2="2.75" stroke="#17384a" stroke-width="0.4"/><line x1="17.60" y1="4.51" x2="18.00" y2="3.82" stroke="#17384a" stroke-width="0.4"/><line x1="20.24" y1="7.15" x2="20.93" y2="6.75" stroke="#17384a" stroke-width="0.4"/><line x1="21.20" y1="10.75" x2="22.00" y2="10.75" stroke="#17384a" stroke-width="0.4"/><line x1="20.24" y1="14.35" x2="20.93" y2="14.75" stroke="#17384a" stroke-width="0.4"/><line x1="17.60" y1="16.99" x2="18.00" y2="17.68" stroke="#17384a" stroke-width="0.4"/><line x1="14.00" y1="17.95" x2="14.00" y2="18.75" stroke="#17384a" stroke-width="0.4"/><line x1="10.40" y1="16.99" x2="10.00" y2="17.68" stroke="#17384a" stroke-width="0.4"/><line x1="7.76" y1="14.35" x2="7.07" y2="14.75" stroke="#17384a" stroke-width="0.4"/><line x1="6.80" y1="10.75" x2="6.00" y2="10.75" stroke="#17384a" stroke-width="0.4"/><line x1="7.76" y1="7.15" x2="7.07" y2="6.75" stroke="#17384a" stroke-width="0.4"/><line x1="10.40" y1="4.51" x2="10.00" y2="3.82" stroke="#17384a" stroke-width="0.4"/><line x1="14" y1="10.75" x2="14" y2="5.15" stroke="#17384a" stroke-width="0.9" stroke-linecap="round"/><line x1="14" y1="10.75" x2="17.64" y2="12.85" stroke="#087f9c" stroke-width="0.9" stroke-linecap="round"/><circle cx="14" cy="10.75" r="0.9" fill="#17384a"/><path d="M30 2.4 h9 l3.6 3.6 v13.4 h-12.6 z" fill="#fff" stroke="#17384a" stroke-width="0.6" stroke-linejoin="round"/><path d="M39 2.4 v3.6 h3.6" fill="none" stroke="#17384a" stroke-width="0.5"/><line x1="32.2" y1="8.6" x2="39.800000000000004" y2="8.6" stroke="#5f7580" stroke-width="0.5"/><line x1="32.2" y1="11.4" x2="40.800000000000004" y2="11.4" stroke="#5f7580" stroke-width="0.5"/><line x1="32.2" y1="14.2" x2="38.2" y2="14.2" stroke="#5f7580" stroke-width="0.5"/><circle cx="42.40" cy="17.60" r="2.6" fill="#6f9a22"/><path d="M41.23 17.60 l0.86 0.86 l1.56 -1.61" fill="none" stroke="#fff" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div><h3>Give leaders time back</h3><p>Ptolemy automatically prepares meeting evidence and reports from the full set of records held across the school.</p></div>
+              </li>
+              <li>
+                <div class="gain-illustration"><svg viewBox="0 0 50 21.5" aria-hidden="true" focusable="false"><line x1="1.0" y1="3.6" x2="49.0" y2="3.6" stroke="#cadbe2" stroke-width="0.4"/><circle cx="16.23" cy="3.6" r="1.4" fill="#17384a"/><circle cx="32.62" cy="3.6" r="1.4" fill="#17384a"/><circle cx="47.12" cy="3.6" r="1.4" fill="#17384a"/><rect x="1.16" y="18.40" width="0.73" height="2.00" rx="0.2" fill="#087f9c"/><rect x="2.20" y="17.63" width="0.73" height="2.77" rx="0.2" fill="#087f9c"/><rect x="3.24" y="16.87" width="0.73" height="3.53" rx="0.2" fill="#087f9c"/><rect x="4.29" y="16.10" width="0.73" height="4.30" rx="0.2" fill="#087f9c"/><rect x="5.33" y="17.33" width="0.73" height="3.07" rx="0.2" fill="#087f9c"/><rect x="6.37" y="16.56" width="0.73" height="3.84" rx="0.2" fill="#087f9c"/><rect x="7.42" y="15.80" width="0.73" height="4.60" rx="0.2" fill="#087f9c"/><rect x="9.50" y="16.26" width="0.73" height="4.14" rx="0.2" fill="#087f9c"/><rect x="10.55" y="15.50" width="0.73" height="4.90" rx="0.2" fill="#087f9c"/><rect x="11.59" y="14.73" width="0.73" height="5.67" rx="0.2" fill="#087f9c"/><rect x="12.63" y="15.96" width="0.73" height="4.44" rx="0.2" fill="#087f9c"/><rect x="13.68" y="15.20" width="0.73" height="5.20" rx="0.2" fill="#087f9c"/><rect x="14.72" y="14.43" width="0.73" height="5.97" rx="0.2" fill="#087f9c"/><rect x="15.77" y="15.66" width="0.73" height="4.74" rx="0.2" fill="#087f9c"/><rect x="18.90" y="13.36" width="0.73" height="7.04" rx="0.2" fill="#087f9c"/><rect x="19.94" y="14.59" width="0.73" height="5.81" rx="0.2" fill="#087f9c"/><rect x="20.98" y="13.83" width="0.73" height="6.57" rx="0.2" fill="#087f9c"/><rect x="22.03" y="13.06" width="0.73" height="7.34" rx="0.2" fill="#087f9c"/><rect x="23.07" y="14.29" width="0.73" height="6.11" rx="0.2" fill="#087f9c"/><rect x="24.11" y="13.52" width="0.73" height="6.88" rx="0.2" fill="#087f9c"/><rect x="26.20" y="11.99" width="0.73" height="8.41" rx="0.2" fill="#087f9c"/><rect x="27.24" y="13.22" width="0.73" height="7.18" rx="0.2" fill="#087f9c"/><rect x="28.29" y="12.46" width="0.73" height="7.94" rx="0.2" fill="#087f9c"/><rect x="29.33" y="11.69" width="0.73" height="8.71" rx="0.2" fill="#087f9c"/><rect x="30.37" y="12.92" width="0.73" height="7.48" rx="0.2" fill="#087f9c"/><rect x="31.42" y="12.15" width="0.73" height="8.25" rx="0.2" fill="#087f9c"/><rect x="34.55" y="11.85" width="0.73" height="8.55" rx="0.2" fill="#087f9c"/><rect x="35.59" y="11.09" width="0.73" height="9.31" rx="0.2" fill="#087f9c"/><rect x="36.63" y="10.32" width="0.73" height="10.08" rx="0.2" fill="#087f9c"/><rect x="37.68" y="11.55" width="0.73" height="8.85" rx="0.2" fill="#087f9c"/><rect x="38.72" y="10.79" width="0.73" height="9.61" rx="0.2" fill="#087f9c"/><rect x="39.77" y="10.02" width="0.73" height="10.38" rx="0.2" fill="#087f9c"/><rect x="41.85" y="10.48" width="0.73" height="9.92" rx="0.2" fill="#087f9c"/><rect x="42.90" y="9.72" width="0.73" height="10.68" rx="0.2" fill="#087f9c"/><rect x="43.94" y="8.95" width="0.73" height="11.45" rx="0.2" fill="#087f9c"/><rect x="44.98" y="10.18" width="0.73" height="10.22" rx="0.2" fill="#087f9c"/><rect x="46.03" y="9.42" width="0.73" height="10.98" rx="0.2" fill="#087f9c"/><rect x="47.07" y="8.65" width="0.73" height="11.75" rx="0.2" fill="#087f9c"/><rect x="48.11" y="7.88" width="0.73" height="12.52" rx="0.2" fill="#087f9c"/><line x1="1.0" y1="20.4" x2="49.0" y2="20.4" stroke="#cadbe2" stroke-width="0.3"/></svg></div>
+                <div><h3>Link leader input to changes in teaching practice</h3><p>Track changes in teaching practice and link them back to what leaders did.</p></div>
+              </li>
+              <li>
+                <div class="gain-illustration"><svg viewBox="0 0 50 21.5" aria-hidden="true" focusable="false"><line x1="6" y1="3.2" x2="25" y2="11.0" stroke="#087f9c" stroke-width="0.8"/><line x1="25" y1="3.2" x2="25" y2="11.0" stroke="#087f9c" stroke-width="0.8"/><line x1="44" y1="3.2" x2="25" y2="11.0" stroke="#087f9c" stroke-width="0.8"/><line x1="25" y1="11.0" x2="25" y2="18.6" stroke="#087f9c" stroke-width="1.1"/><rect x="8" y="7.5" width="34" height="7" rx="3.5" fill="#eef6f8" stroke="#087f9c" stroke-width="0.6"/><text x="25.00" y="12.45" font-size="4.1" fill="#087f9c" font-weight="700" text-anchor="middle">Shared record</text><circle cx="6" cy="3.2" r="2.2" fill="#087f9c"/><circle cx="25" cy="3.2" r="2.2" fill="#087f9c"/><circle cx="44" cy="3.2" r="2.2" fill="#087f9c"/><circle cx="25" cy="18.6" r="2.6" fill="#17384a"/></svg></div>
+                <div><h3>Join up conversations</h3><p>One leader records the evidence. Other leaders can see it straight away if you choose to share it.</p></div>
+              </li>
+              <li>
+                <div class="gain-illustration"><svg viewBox="0 0 50 21.5" aria-hidden="true" focusable="false"><rect x="6.00" y="16.90" width="9.6" height="3.50" rx="0.6" fill="#d6eaf0"/><rect x="16.40" y="13.70" width="9.6" height="6.70" rx="0.6" fill="#a9d3df"/><rect x="26.80" y="10.50" width="9.6" height="9.90" rx="0.6" fill="#5fb0c4"/><rect x="37.20" y="7.30" width="9.6" height="13.10" rx="0.6" fill="#087f9c"/><circle cx="42.00" cy="2.10" r="1.6" fill="#17384a"/><path d="M39.40 7.10 a2.6 2.6 0 0 1 5.2 0 z" fill="#17384a"/></svg></div>
+                <div><h3>Develop new leaders</h3><p>Give new leaders a safe place to practise with increasingly complex data sets and leadership routines.</p></div>
+              </li>
+              <li>
+                <div class="gain-illustration"><svg viewBox="0 0 50 21.5" aria-hidden="true" focusable="false"><rect x="17.0" y="2.6" width="16.0" height="18.2" rx="1.4" fill="#fff" stroke="#17384a" stroke-width="0.7"/><rect x="21.5" y="1.0" width="7" height="3.2" rx="0.8" fill="#17384a"/><circle cx="20.60" cy="8.60" r="1.6" fill="#6f9a22"/><path d="M19.88 8.60 l0.53 0.53 l0.96 -0.99" fill="none" stroke="#fff" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="23.6" y1="8.6" x2="30.4" y2="8.6" stroke="#5f7580" stroke-width="0.6"/><circle cx="20.60" cy="13.20" r="1.6" fill="#6f9a22"/><path d="M19.88 13.20 l0.53 0.53 l0.96 -0.99" fill="none" stroke="#fff" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="23.6" y1="13.2" x2="30.4" y2="13.2" stroke="#5f7580" stroke-width="0.6"/><circle cx="20.60" cy="17.80" r="1.6" fill="#6f9a22"/><path d="M19.88 17.80 l0.53 0.53 l0.96 -0.99" fill="none" stroke="#fff" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="23.6" y1="17.8" x2="30.4" y2="17.8" stroke="#5f7580" stroke-width="0.6"/></svg></div>
+                <div><h3>Build evidence for inspection</h3><p>Link leadership activity to the school development plan as the work happens.</p></div>
+              </li>
+            </ul>
+          </section>
         </div>
       </div>
     </div>
   </header>
 
-
   <main id="main-content">
-    <section class="section-pad" id="evidence">
+    <section class="section-pad leadership-method" id="how-and-why" aria-labelledby="method-title">
       <div class="container">
-        <div class="row align-items-end mb-5 gy-4">
-          <div class="col-lg-7">
-            <p class="eyebrow">The evidence</p>
-            <h2 class="section-title">A sharper picture of what happens day to day.</h2>
-          </div>
+        <div class="leadership-section-intro">
+          <h2 class="section-title" id="method-title">How does it work?</h2>
         </div>
-
-        <div class="activity-grid">
-          <article class="activity-card">
-            <span class="activity-index">01</span>
-            <div class="activity-mark mark-plan" aria-hidden="true"></div>
-            <h3>Practice</h3>
-            <p>How colleagues plan, mark, assess and develop their teaching.</p>
-          </article>
-          <article class="activity-card">
-            <span class="activity-index">02</span>
-            <div class="activity-mark mark-data" aria-hidden="true"></div>
-            <h3>Response</h3>
-            <p>How people use data as it emerges and respond when something changes.</p>
-          </article>
-          <article class="activity-card">
-            <span class="activity-index">03</span>
-            <div class="activity-mark mark-lead" aria-hidden="true"></div>
-            <h3>Leadership</h3>
-            <p>How quickly issues are noticed, understood and acted upon.</p>
-          </article>
-          <article class="activity-card">
-            <span class="activity-index">04</span>
-            <div class="activity-mark mark-grow" aria-hidden="true"></div>
-            <h3>Development</h3>
-            <p>Whether the right training and support reach the right people at the right time.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-pad reveal-section evidence-conversation-section" id="evidence-conversation">
-      <div class="container">
-        <div class="text-center section-heading-narrow mx-auto mb-5">
-          <p class="eyebrow">The conversation &middot; From activity to understanding</p>
-          <h2 class="section-title">Evidence that changes the conversation.</h2>
-        </div>
-        <div class="row g-4">
-          <div class="col-md-4">
-            <article class="reveal-card h-100">
-              <div class="reveal-no">01</div>
-              <h3>The actual investment</h3>
-              <p>See the time and staffing cost invested in a class, subject or initiative—including internal meetings and training.</p>
-              <div class="mini-viz cost-viz" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="reveal-card h-100">
-              <div class="reveal-no">02</div>
-              <h3>The effect of disruption</h3>
-              <p>Follow the consequences of absence, changing priorities and unexpected events across the working week.</p>
-              <div class="mini-viz ripple-viz" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="reveal-card h-100">
-              <div class="reveal-no">03</div>
-              <h3>The impact of a decision</h3>
-              <p>Explore who would carry new work, where time might be gained or lost, and what may need to change elsewhere.</p>
-              <div class="mini-viz decision-viz" aria-hidden="true"><span></span><i></i><i></i><i></i></div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-pad actual-section" id="difference">
-      <div class="container">
-        <div class="row align-items-center gy-5">
-          <div class="col-lg-5">
-            <p class="eyebrow eyebrow-light">The example &middot; Planning change</p>
-            <h2 class="section-title text-white">School life changes the plan.</h2>
-            <p class="actual-copy">Before making a change, understand its chance of success. Ptolemy helps you stress-test an initiative against your school’s capacity to deliver successful change.</p>
-            <ul class="actual-list list-unstyled mt-4 mb-0">
-              <li><span></span>Can we introduce the initiative without removing other tasks?</li>
-              <li><span></span>What existing tasks could be reduced or removed to make it feasible?</li>
-              <li><span></span>Who has the capacity to lead or trial the new approach?</li>
-              <li><span></span>Where will the impact fall across different roles?</li>
-            </ul>
-            <p class="example-snapshot">This is a small example of some of the ways Ptolemy can help your work&mdash;only a snapshot of its wider functionality.</p>
-            <a class="btn btn-light factsheet-download mt-4" href="assets/downloads/Ptolemy-Fact-Sheet-1-Planning-Change.pdf" download>Download Fact Sheet 1 <span>PDF</span></a>
-          </div>
-          <div class="col-lg-7">
-            <figure class="planning-change-graphic" aria-labelledby="planningChangeTitle">
-              <figcaption>
-                <span>Ptolemy Fact Sheet 1 · Planning change</span>
-                <strong id="planningChangeTitle">From the current week to the impact of a proposed change</strong>
-              </figcaption>
-
-              <div class="planning-change-flow">
-                <section class="factsheet-panel current-week-panel">
-                  <span class="factsheet-step">01</span>
-                  <h3>Current working week</h3>
-                  <p class="factsheet-note">Illustrative example</p>
-                  <div class="week-donut-row">
-                    <div class="week-donut" role="img" aria-label="44.5 hours per week: teaching 20.5 hours, planning and marking 11 hours, leadership and training 7.5 hours, other activity 5.5 hours">
-                      <span><strong>44.5</strong>hours / week</span>
-                    </div>
-                    <dl class="week-legend">
-                      <div><dt><i class="legend-teaching"></i>Teaching</dt><dd>20.5h</dd></div>
-                      <div><dt><i class="legend-planning"></i>Planning &amp; marking</dt><dd>11.0h</dd></div>
-                      <div><dt><i class="legend-leadership"></i>Leadership &amp; training</dt><dd>7.5h</dd></div>
-                      <div><dt><i class="legend-other"></i>Other activity</dt><dd>5.5h</dd></div>
-                    </dl>
-                  </div>
-                </section>
-
-                <section class="factsheet-panel scenario-panel">
-                  <span class="factsheet-step">02</span>
-                  <h3>Scenario: add, remove, recalculate</h3>
-                  <div class="scenario-equation" aria-label="44.5 hour current week plus 3.5 hour new initiative minus 2 hour activity removed equals 46 hour predicted week">
-                    <div><strong>44.5h</strong><small>current week</small></div>
-                    <span>+</span>
-                    <div class="equation-add"><strong>3.5h</strong><small>new initiative</small></div>
-                    <span>−</span>
-                    <div class="equation-remove"><strong>2.0h</strong><small>activity removed</small></div>
-                    <span>=</span>
-                    <div><strong>46.0h</strong><small>predicted week</small></div>
-                  </div>
-                  <p class="scenario-levels">Calculated at whole-school, team or individual level.</p>
-                </section>
-
-                <section class="factsheet-panel impact-panel">
-                  <span class="factsheet-step">03</span>
-                  <h3>Weekly impact by role</h3>
-                  <div class="role-impact" aria-label="Illustrative weekly impact by role">
-                    <div><span>Class teacher</span><i><b style="--impact:75%"></b></i><strong>+1.5h</strong></div>
-                    <div><span>Subject leader</span><i><b class="impact-orange" style="--impact:100%"></b></i><strong>+2.0h</strong></div>
-                    <div><span>Support staff</span><i><b class="impact-green" style="--impact:25%"></b></i><strong>+0.5h</strong></div>
-                    <div><span>Senior leader</span><i><b class="impact-navy" style="--impact:40%"></b></i><strong>+0.8h</strong></div>
-                  </div>
-                </section>
+        <div class="method-grid">
+            <article class="reveal-card method-card">
+              <div class="method-visual method-record" aria-hidden="true">
+                <span class="method-person method-person--lead"></span>
+                <span class="method-connector"></span>
+                <div class="method-team"><span class="method-person"></span><span class="method-person"></span><span class="method-person"></span></div>
               </div>
-              <p class="graphic-disclaimer">Illustrative values from Fact Sheet 1. Actual reports are more detailed.</p>
-            </figure>
-          </div>
+              <h3>Enter it once. Everyone has it.</h3>
+              <p>One person records the evidence. Everyone who needs it has it straight away. No rooting around in filing cabinets or hunting through busy, ever-changing shared drives.</p>
+            </article>
+            <article class="reveal-card method-card">
+              <div class="method-visual method-change" aria-hidden="true">
+                <div class="practice-ripple">
+                  <span class="practice-start">1%</span>
+                  <span class="practice-wave"></span>
+                  <strong class="practice-impact">10%?</strong>
+                </div>
+              </div>
+              <h3>Track the 1% things</h3>
+              <p>Everyone talks about the 1% things. Ptolemy helps you track them in everyday teaching practice. And sometimes the 1% things turn out to be the 10% things.</p>
+            </article>
+            <article class="reveal-card method-card">
+              <div class="method-visual method-access" aria-hidden="true">
+                <div class="leader-evidence"><span class="method-person"></span><i></i></div>
+                <div class="leader-evidence"><span class="method-person method-person--lead"></span><i></i><i></i></div>
+                <div class="leader-evidence"><span class="method-person"></span><i></i><i></i><i></i></div>
+              </div>
+              <h3>Recognise leaders as individuals</h3>
+              <p>Leaders have different skills and levels of experience. With Ptolemy, you can tailor the evidence each leader sees, giving them just enough to take the next step in a safe, supported way.</p>
+            </article>
+            <article class="reveal-card method-card">
+              <div class="method-visual method-routine" aria-hidden="true">
+                <div class="routine-meeting">
+                  <span class="method-person method-person--lead"></span>
+                  <span class="routine-bubble"><i></i><i></i><i></i></span>
+                  <span class="method-person"></span>
+                  <span class="routine-table"></span>
+                  <span class="routine-check"></span>
+                </div>
+              </div>
+              <h3>Easy to learn</h3>
+              <p>Keep the observations, conversations and follow-ups your leaders already know. A few changes to how you record them make the whole routine much more efficient.</p>
+            </article>
         </div>
+      </div>
+    </section>
+
+    <section class="section-pad leadership-security" id="security" aria-labelledby="security-title">
+      <div class="container">
+        <div class="leadership-section-intro">
+          <p class="eyebrow">Security</p>
+          <h2 class="section-title" id="security-title">Safe by design</h2>
+        </div>
+        <dl class="security-grid">
+          <div class="security-card">
+            <dt><span class="security-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><text x="12" y="15.2" font-size="8.5" font-weight="800" fill="#087f9c" text-anchor="middle">AI</text><circle cx="12" cy="12" r="9.4" fill="none" stroke="#087f9c" stroke-width="1.7"/><line x1="5.4" y1="5.4" x2="18.6" y2="18.6" stroke="#087f9c" stroke-width="1.7" stroke-linecap="round"/></svg></span>Analysis without AI</dt>
+            <dd>Ptolemy’s analysis does not use AI. Catalaioch Limited maintains the software.</dd>
+          </div>
+          <div class="security-card">
+            <dt><span class="security-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="#087f9c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle fill="none" stroke="#087f9c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" cx="12" cy="10" r="2.4"/></svg></span>UK data storage</dt>
+            <dd>Data is hosted on Microsoft Azure in London, with backups in Wales.</dd>
+          </div>
+          <div class="security-card">
+            <dt><span class="security-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect fill="none" stroke="#087f9c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" x="5" y="10.5" width="14" height="10" rx="2"/><path fill="none" stroke="#087f9c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path fill="none" stroke="#087f9c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 14.5v2.5"/></svg></span>Encryption</dt>
+            <dd>Data is encrypted in storage and in transit.</dd>
+          </div>
+          <div class="security-card">
+            <dt><span class="security-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="#087f9c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5.5c0 4.6-3 8.1-7 9.5-4-1.4-7-4.9-7-9.5V6z"/><path fill="none" stroke="#087f9c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg></span>Independent security testing</dt>
+            <dd>CREST-accredited specialists test the application.</dd>
+          </div>
+          <div class="security-card security-certification">
+            <dt>
+              <span class="security-icon">
+                <a class="security-badge-link" href="https://registry.blockmarktech.com/certificates/c0f04b03-ca83-46d5-ac4c-809a0b7c1965/" target="_blank" rel="noopener noreferrer" aria-label="View Catalaioch Limited’s Cyber Essentials Plus certificate (opens in a new tab)">
+                  <img src="assets/images/Catalaioch-Cyber-Essentials-Plus-Official-Badge.png" width="600" height="600" alt="">
+                  <span class="badge-rollover" aria-hidden="true">View certificate ↗</span>
+                </a>
+              </span>
+              Cyber Essentials Plus
+            </dt>
+            <dd>Catalaioch Limited is certified across the whole organisation.</dd>
+          </div>
+        </dl>
+        <p class="security-enquiry">For more about how we protect school data, <button type="button" data-bs-toggle="modal" data-bs-target="#contactModal">talk to us</button>.</p>
       </div>
     </section>
 
@@ -289,7 +199,46 @@
         </div>
       </div>
     </section>
+
   </main>
+
+  <dialog class="site-privacy" id="privacy" aria-labelledby="privacy-title">
+    <div class="site-privacy-header">
+      <h2 id="privacy-title">Website privacy and accessibility</h2>
+      <form method="dialog">
+        <button class="btn btn-outline-brand btn-sm" type="submit" autofocus>Close</button>
+      </form>
+    </div>
+        <div class="site-privacy-content">
+          <p>Catalaioch Limited is the controller for personal information we use to handle website enquiries. This notice covers the public Ptolemy website and enquiries about it. Schools using the Ptolemy application receive separate data protection information for that service.</p>
+          <section class="site-privacy-topic">
+            <h3>When you contact us</h3>
+            <div class="site-privacy-detail">
+              <p>We use the name, contact details, school or organisation details and other information you choose to give us to reply, manage your enquiry or pilot interest, and follow up where relevant. Our legitimate interest is to respond to people who contact us and manage those conversations. We do not add enquirers to a marketing list or use their information to make automated decisions about them.</p>
+              <p>Providing these details is voluntary. Without a way to contact you, we may be unable to reply. Please leave out pupil records and other sensitive information when contacting us about the website.</p>
+              <p>Zoho Mail handles our email. Our domain uses Zoho’s EU mail service. Zoho says support staff in India may access EU-hosted information in limited circumstances and describes its safeguards in the <a href="https://www.zoho.com/privacy/privacy-faq.html">Zoho privacy FAQ</a>. Contact us to ask about the applicable safeguards or to request a copy.</p>
+              <p>We retain correspondence while an enquiry is open and for as long as we reasonably need it for follow-up, complaint handling or legal claims. Where law requires us to retain a record, we keep it for the required period.</p>
+            </div>
+          </section>
+          <section class="site-privacy-topic">
+            <h3>Website hosting, cookies and external links</h3>
+            <div class="site-privacy-detail">
+              <p>GitHub Pages hosts the public website. GitHub logs and stores visitors’ IP addresses for security. Its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a> explains how long it keeps data and its safeguards when processing data in the United States and other countries.</p>
+              <p>Our website code does not set cookies or use analytics or advertising trackers. Links to other services, including the certificate registry, take you to sites with their own privacy information.</p>
+            </div>
+          </section>
+          <section class="site-privacy-topic">
+            <h3>Your data rights and how to complain</h3>
+            <div class="site-privacy-detail">
+              <p><strong>You have the right to object to our use of your personal information where we rely on legitimate interests.</strong></p>
+              <p>You can also ask for access to your information, for corrections, for deletion, or for us to restrict how we use it. These rights depend on the circumstances.</p>
+              <p>To exercise your rights or raise a data protection complaint, <a href="mailto:info@ptolemyeducation.co.uk?subject=Data%20protection%20request%20or%20complaint">email Catalaioch Limited</a>, call <a href="tel:+447778728477">07778 728 477</a>, or write to the registered office shown below. For a complaint, please tell us what happened and what you would like us to do. We will acknowledge it within 30 days and tell you the outcome without undue delay.</p>
+              <p>You can also <a href="https://ico.org.uk/make-a-complaint/">complain to the Information Commissioner’s Office</a>.</p>
+            </div>
+          </section>
+          <p class="site-accessibility-help">If you have difficulty using this website or need information in another format, <a href="mailto:info@ptolemyeducation.co.uk?subject=Website%20accessibility">email us about accessibility</a> or call <a href="tel:+447778728477">07778 728 477</a>.</p>
+        </div>
+  </dialog>
 
   <footer>
     <div class="container footer-grid">
@@ -298,11 +247,15 @@
       </div>
       <p class="footer-address mb-0">
         <span>Ptolemy School Telemetry, operated by Catalaioch Limited</span>
-        <span>Marlowe Innovation Centre, Marlowe Way, Ramsgate, CT12 6FA</span>
+        <span>Registered office: Marlowe Innovation Centre, Marlowe Way, Ramsgate, England, CT12 6FA</span>
+        <span><a href="mailto:info@ptolemyeducation.co.uk">info@ptolemyeducation.co.uk</a> · <a href="tel:+447778728477">07778 728 477</a></span>
       </p>
       <p class="footer-legal mb-0">
         <span>© Catalaioch Limited</span>
+        <span>Registered in England and Wales</span>
         <span>Company no. 07666765</span>
+        <span>VAT registration no. GB532164907</span>
+        <a href="#privacy">Privacy and accessibility</a>
       </p>
     </div>
   </footer>
@@ -313,18 +266,18 @@
         <div class="modal-header contact-modal-header border-0 px-4 px-md-5 pt-4 pt-md-5">
           <div>
             <h2 class="modal-title" id="contactModalTitle">Start a conversation</h2>
-            <p class="contact-modal-lead">Find out more about the school trial and maybe even register some interest, or ask to learn more about Ptolemy itself and how it works.</p>
+            <p class="contact-modal-lead">Ask about the April school pilots, register your school’s interest, or find out how Ptolemy works.</p>
           </div>
           <button type="button" class="btn-close contact-modal-close" data-bs-dismiss="modal" aria-label="Close contact details"></button>
         </div>
         <div class="modal-body px-4 px-md-5 pb-4 pb-md-5">
           <div class="contact-modal-grid">
             <section class="contact-option">
-              <span class="contact-option-kicker">School trials</span>
-              <h3>April 2027 school trial</h3>
-              <p>Find out more about the supported, no-fee trial or register your interest.</p>
-              <a class="contact-option-action" href="mailto:info@ptolemyeducation.co.uk?subject=April%202027%20trial">
-                <span>Email about the trial<small>info@ptolemyeducation.co.uk</small></span>
+              <span class="contact-option-kicker">School pilots</span>
+              <h3>April 2027 school pilots</h3>
+              <p>Find out what’s involved in a supported, no-fee pilot or register your school’s interest. An enquiry does not reserve a place or commit your school to taking part.</p>
+              <a class="contact-option-action" href="mailto:info@ptolemyeducation.co.uk?subject=April%202027%20school%20pilots">
+                <span>Email about the pilots<small>info@ptolemyeducation.co.uk</small></span>
                 <b aria-hidden="true">&rarr;</b>
               </a>
             </section>
@@ -350,23 +303,15 @@
           </div>
 
           <aside class="privacy-notice" aria-label="Privacy information">
-            <p><strong>Privacy:</strong> If you email us, Catalaioch Limited will use your contact details and message only to reply to and manage your enquiry. We will not add you to a marketing list.</p>
-            <details>
-              <summary>How we use and retain your information</summary>
-              <div>
-                <p>These links open your email application; this website does not submit a contact form. We process your name, email address and message on the basis of our legitimate interests in responding to enquiries. Our email service provider will handle the correspondence for us.</p>
-                <p>We keep the correspondence only until your enquiry is concluded and it is no longer reasonably required, unless we need to retain it to meet a legal or record-keeping obligation.</p>
-                <p>You may ask us for access to your personal data, or ask us to correct, erase or restrict it, and you may object to its use. Contact <a href="mailto:info@ptolemyeducation.co.uk?subject=Data%20protection%20request">info@ptolemyeducation.co.uk</a>. You may also complain to the <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">Information Commissioner’s Office</a>.</p>
-              </div>
-            </details>
+            <p><strong>Privacy:</strong> Catalaioch Limited uses the details you provide to reply to and manage your enquiry. We do not add you to a marketing list. <a href="#privacy" data-open-privacy>Read our website privacy notice</a>.</p>
           </aside>
         </div>
       </div>
     </div>
   </div>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/site.js"></script>
+  <script src="assets/bootstrap-preview/bootstrap.bundle.min.js"></script>
+  <script src="assets/site.js?v=46"></script>
 </body>
 </html>
 
